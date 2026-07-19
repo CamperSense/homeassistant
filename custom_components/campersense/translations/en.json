@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect camperSense account",
+        "description": "Sign in with your camperSense account. Only an access token is stored — never your password.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "base_url": "Cloud URL"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate",
+        "description": "The access token for {email} has expired. Please re-enter your password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid credentials.",
+      "cannot_connect": "Cannot reach the camperSense cloud."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Re-authenticated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "uplink": {
+        "name": "Uplink"
+      },
+      "lte_rssi": {
+        "name": "LTE signal"
+      }
+    },
+    "binary_sensor": {
+      "online": {
+        "name": "Online"
+      }
+    },
+    "device_tracker": {
+      "position": {
+        "name": "Position"
+      }
+    }
+  }
+}

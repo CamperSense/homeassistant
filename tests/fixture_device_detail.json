@@ -1,0 +1,147 @@
+{
+    "data": {
+        "device_id": "smartcamper-demo01",
+        "name": "camperSense Core",
+        "online": true,
+        "last_seen_at": "2026-07-16T21:24:43.000000Z",
+        "firmware_version": "demo-2.5.0",
+        "claimed": true,
+        "sensors": [
+            {
+                "id": 1,
+                "class": "victron",
+                "mac": "C4:DE:00:00:00:01",
+                "label": "Aufbaubatterie",
+                "icon": "battery",
+                "pin_style": "label"
+            },
+            {
+                "id": 2,
+                "class": "victron",
+                "mac": "C4:DE:00:00:00:02",
+                "label": "Ladebooster",
+                "icon": "zap",
+                "pin_style": "label"
+            },
+            {
+                "id": 3,
+                "class": "ruuvi",
+                "mac": "C4:DE:00:00:00:03",
+                "label": "Innenraum",
+                "icon": "thermometer",
+                "pin_style": "label"
+            },
+            {
+                "id": 4,
+                "class": "mopeka",
+                "mac": "C4:DE:00:00:00:04",
+                "label": "Gasflasche",
+                "icon": "flame",
+                "pin_style": "label"
+            },
+            {
+                "id": 5,
+                "class": "bthome",
+                "mac": "C4:DE:00:00:00:05",
+                "label": "K\u00fchlschrank",
+                "icon": "refrigerator",
+                "pin_style": "label"
+            },
+            {
+                "id": 6,
+                "class": "level",
+                "mac": "C4:DE:00:00:00:06",
+                "label": "Wasserwaage",
+                "icon": "ruler",
+                "pin_style": "label"
+            }
+        ],
+        "last_state": {
+            "schema": 1,
+            "id": "smartcamper-demo01",
+            "fw": "demo-2.5.0",
+            "up": -169200,
+            "link": "wifi",
+            "wifi": {
+                "ssid": "Stellplatz-WLAN",
+                "rssi": -52
+            },
+            "iv": 300,
+            "ts": 1784237083,
+            "gps": {
+                "lat": 47.5596,
+                "lon": 10.7498,
+                "alt": 812,
+                "spd": 0,
+                "sats": 11
+            },
+            "lte": {
+                "rssi": -83,
+                "op": "Demo-Netz",
+                "act": "LTE",
+                "plmn": "262-01",
+                "band": "EUTRAN-BAND20",
+                "rsrp": -104,
+                "rsrq": -12
+            },
+            "sensors": [
+                {
+                    "cls": "victron",
+                    "mac": "C4:DE:00:00:00:01",
+                    "rssi": -58,
+                    "v": 13.43,
+                    "i": -4.8,
+                    "soc": 91.9,
+                    "ah": -8.1,
+                    "age": 6,
+                    "ttg": 1149
+                },
+                {
+                    "cls": "victron",
+                    "mac": "C4:DE:00:00:00:02",
+                    "rssi": -63,
+                    "sub": "orionxs",
+                    "state": "off",
+                    "age": 6
+                },
+                {
+                    "cls": "ruuvi",
+                    "mac": "C4:DE:00:00:00:03",
+                    "rssi": -66,
+                    "t": 23.7,
+                    "h": 46,
+                    "p": 101320,
+                    "bat": 2980,
+                    "age": 14
+                },
+                {
+                    "cls": "mopeka",
+                    "mac": "C4:DE:00:00:00:04",
+                    "rssi": -79,
+                    "level_mm": 132,
+                    "temp": 14,
+                    "bat": 3.05,
+                    "age": 45
+                },
+                {
+                    "cls": "bthome",
+                    "mac": "C4:DE:00:00:00:05",
+                    "rssi": -71,
+                    "t": 5.8,
+                    "h": 61,
+                    "bat": 84,
+                    "age": 20
+                },
+                {
+                    "cls": "level",
+                    "mac": "C4:DE:00:00:00:06",
+                    "rssi": -60,
+                    "roll": 0.4,
+                    "pitch": -0.7,
+                    "yaw": 182,
+                    "age": 30
+                }
+            ]
+        }
+    }
+}
