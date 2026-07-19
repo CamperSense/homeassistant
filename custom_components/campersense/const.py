@@ -10,7 +10,7 @@ from __future__ import annotations
 
 DOMAIN = "campersense"
 
-DEFAULT_BASE_URL = "https://cloud.smartcamper.app"
+DEFAULT_BASE_URL = "https://cloud.campersense.app"
 CONF_BASE_URL = "base_url"
 CONF_TOKEN = "token"
 CONF_EMAIL = "email"

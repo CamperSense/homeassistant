@@ -34,5 +34,5 @@ class CampersenseEntity(CoordinatorEntity[CampersenseCoordinator]):
             manufacturer="camperSense",
             model="camperSense Box",
             sw_version=device.firmware if device else None,
-            configuration_url="https://cloud.smartcamper.app",
+            configuration_url="https://cloud.campersense.app",
         )

@@ -26,7 +26,7 @@ Home Assistant neu starten.
 *Einstellungen → Geräte & Dienste → Integration hinzufügen → camperSense*,
 dann mit E-Mail und Passwort deines camperSense-Kontos anmelden.
 Gespeichert wird **nur ein Zugriffs-Token**, nie das Passwort. Die Cloud-URL
-bleibt im Normalfall auf `https://cloud.smartcamper.app`.
+bleibt im Normalfall auf `https://cloud.campersense.app`.
 
 ## Entities
 
